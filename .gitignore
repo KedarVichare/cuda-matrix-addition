@@ -1,0 +1,11 @@
+*.o
+*.su
+matrix_add
+*.out
+*.cu.c
+.vscode/
+build/
+*.swp
+*.swo
+*~
+.DS_Store
